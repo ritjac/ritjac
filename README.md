@@ -1,4 +1,14 @@
-## Hi there 👋
+## About Me 👋
+
+👨‍⚕️ I am a 5th-year medical student at Imperial College London, currently immersed in clinical rotations with a focus on obstetrics and gynecology. Alongside my medical training, I hold an intercalated BSc in Pharmacology, enriching my understanding of drug mechanisms, clinical pharmacology, and research techniques.
+
+🌐 My journey sits at the exciting intersection of medicine, finance, and technology, empowering me to tackle healthcare challenges with a multidisciplinary approach. With a strong foundation in Python programming, AI & machine learning, clinical data analysis, and financial modeling, I am passionate about applying cutting-edge tech to improve patient outcomes.
+
+📜 Certified in digital clinical safety, software development, and corporate finance, I combine hands-on research experience with strategic insights to develop practical solutions bridging science and care.
+
+🧑‍🏫 Beyond research and coding, I enjoy academic tutoring and mentoring, sharing knowledge in sciences and programming to empower others.
+
+🚀 This GitHub portfolio showcases my technical projects, research summaries, and educational content, reflecting both my skills and interests. Feel free to explore my repositories and connect with me on LinkedIn to learn more about my professional path and future aspirations.
 
 <!--
 **ritjac/ritjac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
